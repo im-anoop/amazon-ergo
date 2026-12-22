@@ -1,4 +1,4 @@
-# anoop-kumars-projects-agent
+# -agent
 
 Based on the [eve Coding Agent template](https://eve.dev/templates/eve-coding-agent-template).
 
