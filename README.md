@@ -1,6 +1,5 @@
 # -agent
-
-Based on the [eve Coding Agent template](https://eve.dev/templates/eve-coding-agent-template).
+AWS ERGO
 
 The selected channels are configured through Vercel Connect. Mention @anoop-kumars-projects-agent in a GitHub issue or pull request comment after deployment. Set GITHUB_BOT_NAME to your GitHub App slug if it differs from the project name. GitHub invocations require repository owner, member, or collaborator standing.
 
